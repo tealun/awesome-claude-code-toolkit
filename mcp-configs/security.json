@@ -7,6 +7,18 @@
     "snyk": {
       "command": "npx",
       "args": ["-y", "snyk-mcp-server"]
+    },
+    "airgap": {
+      "command": "npx",
+      "args": ["-y", "airgap-mcp"],
+      "env": {
+        "GMI_AGENTBOX_API_KEY": "<your-gmi-agentbox-key>"
+      }
+    },
+    "quorumproof": {
+      "type": "http",
+      "url": "https://quorumproof.com/mcp",
+      "description": "Hosted read-only MCP server for DNS and DMARC checks, C# and SQL Server rounding comparisons, and AWS RDS Extended Support cost estimates. No authentication required. Submitted domains go to QuorumProof. Docs at https://quorumproof.com/docs/"
     }
   }
 }
